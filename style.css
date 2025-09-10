@@ -1,0 +1,332 @@
+*{
+   margin:0;
+   padding:0;
+   box-sizing: border-box;
+}
+
+body{
+  background-color: black;
+}
+
+.logo{
+  fill :rgb(229, 9, 20);
+  width: 9.85rem;
+    height: 2.5rem;
+    display:block;
+    z-index: 1;
+    padding: 1.5rem;
+
+}
+nav{
+   display: flex;
+   flex-direction:row;
+   justify-content:space-around;
+   top: 10px;
+   position: relative;
+}
+.sign-in{
+   text-decoration: none;
+   background-color:red;
+   color: white;
+   font-size: 0.875rem;
+   font-weight: 900;
+   padding: 0.375rem 3rem;  
+   border-radius: 0.25rem;
+
+}
+select{
+    padding-top: 0.375rem;
+    padding-right: calc(2.25rem + 0rem);
+    padding-bottom: 0.375rem;
+    padding-left: calc(0.625rem + 1rem + 0.5rem);
+    background-color: transparent;
+    color:white;
+    font-weight: 600;
+    background-color:black;
+}
+.side-buttons{
+   display: flex;
+   flex-direction: centre;
+   align-items: center;
+   gap: 10px;
+   z-index: 1;
+}
+.main{
+   background-image: url(assets/bg.jpj.jpg);
+   width: 100%;
+   height: 90vh; 
+   background-size:cover;
+   background-repeat: no-repeat;
+   background-position: center;
+   position:relative; 
+   top:0;
+   left:0;
+} 
+.box{
+   background-color: black;
+   height: 100%;
+   width: 100%;
+   position: absolute;
+   top: 0;
+   left: 0;
+   opacity:0.74;
+   z-index: 0;
+}
+ .text{
+   color: white;
+   position: absolute;
+   z-index: 1;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center; 
+   height: 100%;
+   width: 100%;
+   text-align: center;
+   font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;;
+ }
+
+ h1{
+   font-size :clamp(2rem, 5vw, 4rem);
+   font-weight : 900;
+ }
+
+ p{
+   font-size: 1rem;
+   font-weight: 500;
+   line-height: 1.5;
+   margin-top: 12px;
+ }
+
+ span{
+   font-size: 1rem;
+   font-weight: 500;
+   line-height: 1.5;
+   margin-top: 12px;
+ }
+
+
+ .center-buttons{
+   position: relative;
+   top: 10px;
+   gap: 15px;
+   display: flex;
+   flex-wrap: wrap;
+   align-items: center;
+   justify-content: center;
+   padding: 20px;
+ }
+
+ input{
+   background-color: transparent;
+   color: white;
+   width:clamp(200px , 22.4vw, 500px);
+   height:50px;
+   padding: 0 15px;
+   border: 1px solid grey;
+   border-radius: 0.25rem;
+   font-size: 1rem;
+ }
+
+.button-gs{
+  background-color: red;
+  color: white;
+  padding: 0  1.5rem;
+  border: 1px solid grey;
+  font-size: 1.1rem;
+  font-weight: 700;
+  height: 50px;
+  border-radius:0.25rem;
+  cursor: pointer;
+}
+
+.bottom-curve{
+  border: 4px solid red;
+  border-radius: 100% 100% 0px 0px;
+  height: 100px;
+  width: 100%;
+  background: radial-gradient(50% 500% at 50% -420%,
+                    rgba(64, 97, 231, 0.4) 80%,
+                    rgba(0, 0, 0, 0.1) 100% ),black;
+  border-left: none;
+  border-right: none;
+  border-bottom: none;
+
+}
+
+.card-container{
+  display:flex;
+ gap:10px;
+ overflow-x:auto;
+ scroll-behavior: smooth;
+}
+
+.main-card{
+ width:clamp(120px, 15vw, 200px);
+ aspect-ratio: 2/3;
+  background-color: aqua;
+  border-radius: 1rem;
+  position: relative;
+  transition:transform 0.3s ease;
+  flex-shrink: 0;
+
+} 
+
+.main-card:hover{
+  transform:scale(1.02);
+}
+
+.card-wrapper{
+  position:relative;
+}
+
+
+.scroll-btn{
+    background-color:black;
+    height:9vh;
+    width:1.5vw;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    border-radius: 0.25rem;
+    border: none;
+    cursor: pointer;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+}
+
+.scroll-btn.left{
+  left: 0;
+}
+
+.scroll-btn.right{
+  right: 0;
+}
+
+.responsive-wrapper{
+  width: clamp(400px, 75vw, 1100px);
+  margin: 0 auto;
+}
+
+.info-cards{
+  display:flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+
+ .info-card{
+  background:linear-gradient(149deg, #192247 0%, #210e17 96.86%);
+  color: white;
+  flex: 1 1 220px;
+  max-width: 250px;
+  height: clamp(250px, 25vh, 300px);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 20px;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+  position: relative;
+ }
+
+
+ .faq-section{
+  width: 100%;
+  margin: 1rem;
+  padding: 0 20px;
+  background-color: black;
+ }
+
+ .faq-title{
+  color: white;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+ }
+
+ .faq-items{
+  background-color: rgb(52, 51, 51);
+  margin-bottom: 0.5rem;
+ }
+
+
+ .faq-question{
+  width: 100%;
+  background-color: rgb(52, 51, 51);
+  color: white;
+  font-size: 1.2rem;
+  text-align: left;
+  padding: 1rem;
+  cursor: pointer;
+  font-weight: 500;
+  position: relative;
+ }
+
+ .faq-answer{
+    background-color: rgb(52, 51, 51);
+    color: white;
+    font-size: 1.25rem;
+    display: none;
+    border-radius: 0rem;
+    max-height:unset;
+    padding: 0.5rem;
+ }
+
+
+ .faq-question::after{
+  content: "+";
+  font-size: 1.5rem;
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+
+ }
+
+
+.card1 { background-image: url("https://occ-0-2164-1009.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABeoohnxFnnker6egKMvwn6DeDzabFIl9ofD4lkS5kkiTPw-oLlWlg5EpZ55JS5_fxaNaPe3XQikLVASgsLctH9EVpSaAa9-tUfqu6sGD8TTXs0N1KWu9-ZWOWYdhA6HajAgl.jpg?r=f17");
+   background-size: cover;
+    background-position: center; }
+
+.card2 { background-image: url("https://occ-0-2164-1009.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABfQ5nmTHylEEHsDPInZ5L8im0Ywh55F1Ks6iTnmLOvTXtQKykjWSOIF6jmR0N3Rns9gcBarmI2XQcJm_6mRWdfkfk1R3nI5qu43r11VP85QE56AvKuRchyJ1GvWsyTFLR4TX.jpg?r=846"); 
+  background-size: cover; 
+  background-position: center; }
+.card3 { background-image: url("https://occ-0-2164-1009.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABa9FB-3c9xHZ4Bvu-KKWmPbim0x2cD9vXbKk1qnH-DHQvIAj-B_6KyYoVxlFguwVx4IXa_ni-13A4z8ZwPlXDsy2zsgbNg8TgNI.jpg?r=97b");
+       background-size: cover; 
+        background-position: center; }
+.card4 { background-image: url("https://occ-0-2164-1009.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABb4gKZLhdC-EVRjZLQK3urvHlgV-lANKan3WXqOpghQwCT7RHMVQPGeaudSbc64jnCVOO9sKliR5aQowrDencoRfw-S3F134nJQ.jpg?r=d95");
+   background-size: cover;
+    background-position: center; }
+.card5 { background-image: url("https://occ-0-2164-1009.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABbRxliBQkv0m4gt7qHZe3pPXrGxS1eoi-2Jii59kHQseU1C5_sqChQhNyne0rUtXssMZam_q6c-c-7q8jEbyb8BCjKY-283LGP4.jpg?r=589");
+   background-size: cover; 
+   background-position: center; }
+.card6 { background-image: url("https://occ-0-2164-1009.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABZV4NmkRBbtoq8O_5Aro81rbq4CRwiku0decuhWlpXGKK4pGsQ9LDCWu_Yf0jv8z5goKbOMQxZ-7ZJDxzXDBbkQcobG_TzvyQsNq6FqbmzhZ-z2jB5kKb1mk6-4mwpXXdznp.jpg?r=609"); 
+  background-size: cover;
+   background-position: center; }
+.card7 { background-image: url("https://occ-0-2164-1009.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABV2n7mMi6dW69Tp7xFOE3y_RU2P3K1U2RB0w54gcFKL5KipH-6rpTVDv-Kr3QrqGKPyFAJQr9QlW3OP9-a5xBMToWji_mZiDwCnMoGPSXlUi1T0DePwXGHsNe2ZsNC7nQK_9.jpg?r=f63"); 
+  background-size: cover;
+   background-position: center; }
+.card8 { background-image: url("https://occ-0-2164-1009.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABYrI04yh4N6ETwioGSDJyzI4g6B1gfLnXAUGir1dwA07qKwr5_rWAmgkDBRIG-l5ep8dcUm-Z3gP-sbU_ZOBu0c0Rgf6sNtcT-g.jpg?r=933");
+   background-size: cover;
+    background-position: center; }
+.card9 { background-image: url("https://occ-0-2164-1009.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABeOH-tt4PwRFSaGFOgeg-dr6M21nzym0h9shdml8W8pqTa1hCQgwGrJyGWxbiMKqfdinPstpnT4QmdhS6vlrBzuWvEL2FhqorBM.jpg?r=3bf");
+   background-size: cover;
+    background-position: center; }
+.card10 { background-image: url("https://occ-0-2164-1009.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABQl-0Hu7U2WQwGHht80vU4BRguoWh3K-Z5GGAXyT5ZkOVtKC82-7VF873JMCZj8C_nFeWDDAiDW9z-l0jk1gXUQmvZgmsvMrY0A.jpg?r=396");
+   background-size: cover;
+    background-position: center; }
+
+
+
+
+
+
+
+
+
+
